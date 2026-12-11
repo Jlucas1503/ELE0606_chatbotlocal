@@ -1,0 +1,8 @@
+# PyTorch otimizado para CPU
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch
+transformers>=4.56.0
+huggingface_hub
+safetensors
+gradio>=5.0
